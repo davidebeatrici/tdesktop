@@ -9,6 +9,9 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 
 #include "base/openssl_help.h"
 
+#include "logs.h"
+#include "scheme.h"
+
 namespace MTP::details {
 namespace {
 

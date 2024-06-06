@@ -16,6 +16,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include <QtCore/QFile>
 #include <QtCore/QDateTime>
 
+#include <range/v3/all.hpp>
+
 namespace Export {
 namespace Output {
 namespace {

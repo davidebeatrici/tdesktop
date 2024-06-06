@@ -10,6 +10,10 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "mtproto/details/mtproto_serialized_request.h"
 #include "mtproto/mtproto_response.h"
 
+#include <QtCore/QObject>
+
+#include <rpl/rpl.h>
+
 namespace MTP {
 namespace details {
 

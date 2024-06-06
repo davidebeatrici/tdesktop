@@ -18,6 +18,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 
 #include <cmath>
 
+#include <range/v3/all.hpp>
+
 namespace MTP::details {
 namespace {
 

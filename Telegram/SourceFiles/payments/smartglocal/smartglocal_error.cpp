@@ -7,6 +7,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #include "smartglocal/smartglocal_error.h"
 
+#include <QtCore/QJsonObject>
+
 namespace SmartGlocal {
 
 Error::Code Error::code() const {

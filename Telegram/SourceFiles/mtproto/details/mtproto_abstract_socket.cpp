@@ -10,6 +10,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "mtproto/details/mtproto_tcp_socket.h"
 #include "mtproto/details/mtproto_tls_socket.h"
 
+#include "logs.h"
+
 namespace MTP::details {
 
 std::unique_ptr<AbstractSocket> AbstractSocket::Create(

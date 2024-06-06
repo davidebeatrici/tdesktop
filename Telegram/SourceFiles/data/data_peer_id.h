@@ -7,6 +7,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #pragma once
 
+#include "scheme.h"
+
 using BareId = uint64;
 
 struct PeerIdZeroHelper {

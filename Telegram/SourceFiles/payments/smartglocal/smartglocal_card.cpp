@@ -7,6 +7,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #include "smartglocal/smartglocal_card.h"
 
+#include <QtCore/QJsonObject>
 #include <QtCore/QRegularExpression>
 
 namespace SmartGlocal {

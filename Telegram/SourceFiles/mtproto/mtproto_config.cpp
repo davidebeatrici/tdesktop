@@ -11,6 +11,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "mtproto/type_utils.h"
 #include "logs.h"
 
+#include <QtCore/QIODevice>
+
 namespace MTP {
 namespace {
 

@@ -7,8 +7,14 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #pragma once
 
+#include "base/basic_types.h"
 #include "base/flags.h"
 #include "base/flat_map.h"
+
+#include "scheme.h"
+
+#include <QtCore/QByteArray>
+#include <QtCore/QString>
 
 namespace Export {
 namespace Output {

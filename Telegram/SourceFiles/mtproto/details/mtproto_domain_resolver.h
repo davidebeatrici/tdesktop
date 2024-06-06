@@ -9,6 +9,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 
 #include "base/weak_ptr.h"
 
+#include <crl/crl.h>
+
 #include <QtCore/QPointer>
 #include <QtNetwork/QNetworkReply>
 #include <optional>

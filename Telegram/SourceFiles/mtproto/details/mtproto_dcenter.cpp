@@ -13,6 +13,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "mtproto/mtp_instance.h"
 #include "mtproto/special_config_request.h"
 
+#include "logs.h"
+
 namespace MTP {
 namespace details {
 namespace {

@@ -7,6 +7,9 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #pragma once
 
+#include "mtproto/core_types.h"
+
+#include <QtCore/QObject>
 #include <QtCore/QReadWriteLock>
 
 namespace MTP {

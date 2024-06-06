@@ -11,6 +11,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "mtproto/mtproto_response.h"
 #include "mtproto/facade.h"
 
+#include <crl/crl.h>
+
 namespace MTP {
 
 class ConcurrentSender::HandlerMaker final {

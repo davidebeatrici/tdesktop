@@ -13,8 +13,11 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "base/invoke_queued.h"
 #include "base/unixtime.h"
 
+#include "scheme.h"
+
 #include <QtCore/QtEndian>
-#include <range/v3/algorithm/reverse.hpp>
+
+#include <range/v3/all.hpp>
 
 namespace MTP::details {
 namespace {

@@ -15,8 +15,13 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "base/bytes.h"
 #include "base/options.h"
 #include "base/random.h"
+
+#include "logs.h"
+
 #include <set>
 #include <deque>
+
+#include <range/v3/all.hpp>
 
 namespace Export {
 namespace {

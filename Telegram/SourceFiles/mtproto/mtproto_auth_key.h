@@ -8,8 +8,13 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #pragma once
 
 #include "base/bytes.h"
+
+#include "mtproto/core_types.h"
+
 #include <array>
 #include <memory>
+
+#include <crl/crl.h>
 
 namespace MTP {
 

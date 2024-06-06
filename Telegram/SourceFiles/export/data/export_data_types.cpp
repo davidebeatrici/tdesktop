@@ -13,14 +13,15 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "ui/text/format_values.h"
 #include "core/mime_type.h"
 #include "core/utils.h"
+
+#include "logs.h"
+
 #include <QtCore/QDateTime>
 #include <QtCore/QTimeZone>
 #include <QtCore/QRegularExpression>
 #include <QtGui/QImageReader>
-#include <range/v3/algorithm/max_element.hpp>
-#include <range/v3/view/all.hpp>
-#include <range/v3/view/transform.hpp>
-#include <range/v3/range/conversion.hpp>
+
+#include <range/v3/all.hpp>
 
 namespace Export {
 namespace Data {

@@ -7,6 +7,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #include "mtproto/details/mtproto_received_ids_manager.h"
 
+#include "logs.h"
+
 namespace MTP::details {
 
 ReceivedIdsManager::Result ReceivedIdsManager::registerMsgId(

@@ -7,6 +7,13 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #pragma once
 
+#include "base/basic_types.h"
+#include "base/bytes.h"
+
+#include <QtNetwork/QNetworkProxy>
+
+#include <crl/crl.h>
+
 namespace MTP {
 
 struct ProxyData {

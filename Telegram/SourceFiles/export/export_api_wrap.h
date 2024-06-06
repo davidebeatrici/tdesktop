@@ -8,7 +8,12 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #pragma once
 
 #include "mtproto/mtproto_concurrent_sender.h"
+#include "base/flat_set.h"
 #include "data/data_peer_id.h"
+
+#include "scheme.h"
+
+#include <rpl/rpl.h>
 
 namespace Export {
 namespace Data {

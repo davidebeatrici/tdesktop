@@ -10,6 +10,13 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "base/bytes.h"
 #include "base/basic_types.h"
 
+#include <QtCore/QThread>
+
+#include <rpl/rpl.h>
+
+class QNetworkProxy;
+class QThread;
+
 namespace MTP::details {
 
 class AbstractSocket : protected QObject {

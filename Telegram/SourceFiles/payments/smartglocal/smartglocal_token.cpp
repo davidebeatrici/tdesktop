@@ -7,6 +7,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #include "smartglocal/smartglocal_token.h"
 
+#include <QtCore/QJsonObject>
+
 namespace SmartGlocal {
 
 QString Token::tokenId() const {

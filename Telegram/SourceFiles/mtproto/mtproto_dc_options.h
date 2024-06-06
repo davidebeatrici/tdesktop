@@ -8,12 +8,18 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #pragma once
 
 #include "base/bytes.h"
+#include "base/flat_map.h"
+#include "base/flat_set.h"
+
+#include "scheme.h"
 
 #include <QtCore/QReadWriteLock>
 #include <string>
 #include <vector>
 #include <map>
 #include <set>
+
+#include <rpl/rpl.h>
 
 namespace MTP {
 namespace details {

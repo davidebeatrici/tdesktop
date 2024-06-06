@@ -7,13 +7,20 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #include "mtproto/details/mtproto_domain_resolver.h"
 
+#include "base/algorithm.h"
+#include "base/assertion.h"
 #include "base/random.h"
 #include "base/invoke_queued.h"
 #include "base/call_delayed.h"
 
+#include "logs.h"
+
 #include <QtCore/QJsonDocument>
 #include <QtCore/QJsonArray>
 #include <QtCore/QJsonObject>
+#include <QtCore/QString>
+#include <QtNetwork/QNetworkProxy>
+
 #include <range/v3/algorithm/shuffle.hpp>
 #include <range/v3/algorithm/reverse.hpp>
 #include <range/v3/algorithm/remove.hpp>

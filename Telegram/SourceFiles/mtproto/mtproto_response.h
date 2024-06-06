@@ -7,7 +7,12 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #pragma once
 
+#include "base/basic_types.h"
 #include "base/flat_set.h"
+
+#include "scheme.h"
+
+#include <QtCore/QString>
 
 namespace MTP {
 

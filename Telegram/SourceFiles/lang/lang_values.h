@@ -9,6 +9,15 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 
 #include "lang/lang_tag.h"
 
+#include "base/assertion.h"
+#include "base/basic_types.h"
+
+#include <type_traits>
+
+#include <QtCore/QString>
+
+#include <rpl/rpl.h>
+
 enum lngtag_count : int;
 
 namespace Lang {

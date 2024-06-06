@@ -15,6 +15,10 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "export/output/export_output_stats.h"
 #include "mtproto/mtp_instance.h"
 
+#include "logs.h"
+
+#include <range/v3/all.hpp>
+
 namespace Export {
 namespace {
 

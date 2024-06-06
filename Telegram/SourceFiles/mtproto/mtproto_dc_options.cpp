@@ -12,8 +12,13 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #include "mtproto/connection_tcp.h"
 #include "storage/serialize_common.h"
 
+#include "logs.h"
+
 #include <QtCore/QFile>
 #include <QtCore/QRegularExpression>
+#include <QtCore/QString>
+
+#include <range/v3/all.hpp>
 
 namespace MTP {
 namespace {

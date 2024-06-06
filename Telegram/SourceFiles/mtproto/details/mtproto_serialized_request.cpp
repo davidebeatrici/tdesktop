@@ -9,6 +9,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 
 #include "base/random.h"
 
+#include "scheme.h"
+
 namespace MTP::details {
 namespace {
 
